@@ -20,13 +20,20 @@ Tujuan Pembelajaran :
 Fitur Utama
 
 - Implicit Animation
+
 Menggunakan AnimatedContainer untuk perubahan ukuran dan warna secara otomatis saat state berubah.
 
 - Explicit Animation
+
 Menggunakan AnimationController, Tween, dan AnimatedBuilder untuk mengontrol animasi secara penuh.
 
 - Page Transition
+
 Menerapkan transisi halaman custom menggunakan PageRouteBuilder dan SlideTransition.
+
+- Interactive Animation
+
+Animasi yang merespon input pengguna menggunakan GestureDetector dan AnimatedScale.
 
 - Interactive Animation
 Animasi yang merespon input pengguna menggunakan GestureDetector dan AnimatedScale.
